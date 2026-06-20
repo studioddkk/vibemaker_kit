@@ -32,7 +32,7 @@ description: "사용자가 '노션 스타일로', 'Vercel처럼', 'Stripe 같이
 다음 우선순위로 시도:
 
 1. **VoltAgent/awesome-design-md 컬렉션** (1순위)
-   - URL 패턴: `https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/{brand}/DESIGN.md`
+   - URL 패턴: `https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/{brand}/DESIGN.md`
    - 약 70+ 브랜드 지원 (vercel, stripe, notion, linear, figma, supabase, raycast, airbnb, apple, bmw, ferrari, tesla, spotify, shopify, claude 등)
 
 2. **브랜드 공식 디자인 시스템 페이지** (2순위)
@@ -126,7 +126,7 @@ CLAUDE.md 에 다음 한 줄을 추가하면 더 확실히 적용됩니다:
 
 ### 시나리오 A — "노션 스타일로 만들어줘"
 1. "노션" → "notion" 정규화
-2. `https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/notion/DESIGN.md` 시도
+2. `https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/notion/DESIGN.md` 시도
 3. 성공 → 다운로드 → `DESIGN.md` 저장
 4. "DESIGN.md 생성됨. CLAUDE.md 에 참조 추가할까요?"
 
